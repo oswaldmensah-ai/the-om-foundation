@@ -1,0 +1,15 @@
+{
+  "name": "Hope & Dignity Foundation",
+  "short_name": "Hope & Dignity",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f3ea",
+  "theme_color": "#16382c",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

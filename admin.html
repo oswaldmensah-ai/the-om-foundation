@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#16382c">
+    <title>Website editor | THE OM Foundation</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+    <main class="shell">
+        <header class="topbar">
+            <a class="brand" href="/" aria-label="Hope & Dignity Foundation website">
+                <span class="brand-mark" aria-hidden="true">H&amp;D</span>
+                <span><strong>Hope &amp; Dignity</strong><small>Website editor</small></span>
+            </a>
+            <a class="site-link" href="/">View website ↗</a>
+        </header>
+
+        <section class="login-card" id="login-view" aria-labelledby="login-title" hidden>
+            <p class="eyebrow">Admin access</p>
+            <h1 id="login-title">Sign in to edit your website.</h1>
+            <p>Use the admin password configured by your website administrator.</p>
+            <form id="login-form">
+                <label for="password">Admin password</label>
+                <input id="password" name="password" type="password" autocomplete="current-password" required>
+                <button class="button" type="submit">Sign in</button>
+            </form>
+            <p class="message" id="login-message" role="status"></p>
+        </section>
+
+        <section id="editor-view" hidden>
+            <div class="page-heading">
+                <div>
+                    <p class="eyebrow">Content management</p>
+                    <h1>Update your website</h1>
+                    <p>Edit the text below or upload replacement images. Changes appear on the public website after you save.</p>
+                </div>
+                <button class="button button-outline" id="logout-button" type="button">Sign out</button>
+            </div>
+            <div class="editor-toolbar">
+                <span class="message" id="save-message" role="status">Loading website content…</span>
+                <button class="button" id="save-button" type="button" disabled>Save changes</button>
+            </div>
+            <form id="content-form" class="content-sections"></form>
+            <p class="footnote">Image uploads accept JPG, PNG, GIF or WebP files up to 5 MB. List items can be edited here; the number of items is fixed.</p>
+        </section>
+
+        <p class="global-message" id="global-message" role="alert"></p>
+    </main>
+    <script src="admin.js"></script>
+</body>
+
+</html>

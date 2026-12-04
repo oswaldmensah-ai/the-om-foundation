@@ -1,0 +1,170 @@
+{
+  "foundation": {
+    "name": "Hope & Dignity",
+    "phone": "0538938140",
+    "whatsapp": "0538938140",
+    "email": "iconichero349@gmail.com",
+    "mobileMoney": [
+      {
+        "network": "MTN Mobile Money",
+        "accountName": "OSWALD MENSAH",
+        "number": "0538938140"
+      }
+    ],
+    "bank": {
+      "bankName": "OSWALD MENSAH & CO. LTD",
+      "accountName": "123456789",
+      "accountNumber": "1234567890",
+      "branch": "Main Branch"
+    }
+  },
+  "navigation": {
+    "about": "About",
+    "causes": "Our causes",
+    "projects": "Projects",
+    "impact": "Impact",
+    "contact": "Contact",
+    "donate": "Donate now"
+  },
+  "hero": {
+    "eyebrow": "Compassion in action across Ghana",
+    "titleFirst": "Restoring hope.",
+    "titleSecond": "Transforming lives.",
+    "lead": "Standing beside prisoners, widows, orphans and persons with disabilities through dignified, practical and lasting support.",
+    "button": "Make a donation",
+    "link": "Explore our causes",
+    "image": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=900&q=85",
+    "badge": "Together, we rise",
+    "quote": "Every person deserves to live with dignity, purpose and the opportunity to thrive.",
+    "attribution": "Our promise to the communities we serve"
+  },
+  "trust": [
+    { "number": "01", "label": "Compassion" },
+    { "number": "02", "label": "Transparency" },
+    { "number": "03", "label": "Accountability" },
+    { "number": "04", "label": "Dignity" }
+  ],
+  "about": {
+    "eyebrow": "Who we are",
+    "titleFirst": "A family’s promise",
+    "titleSecond": "to serve with purpose.",
+    "lead": "Hope & Dignity Foundation exists to bring practical, compassionate and transparent support to people who are too often overlooked.",
+    "paragraph": "Rooted in Ghana and guided by community needs, we work to create opportunities for people to rebuild, grow and participate fully in society.",
+    "link": "Meet with our team",
+    "purpose": [
+      {
+        "number": "01",
+        "title": "Our mission",
+        "text": "Restore hope and dignity through welfare, empowerment, education and inclusion."
+      },
+      {
+        "number": "02",
+        "title": "Our vision",
+        "text": "A Ghana where no one is forgotten and every person can live with dignity and purpose."
+      },
+      {
+        "number": "03",
+        "title": "Our approach",
+        "text": "Listen first, respond responsibly and build partnerships that strengthen communities."
+      }
+    ]
+  },
+  "causes": {
+    "eyebrow": "What we do",
+    "titleFirst": "Four causes.",
+    "titleSecond": "One commitment.",
+    "intro": "We combine care with opportunity—helping individuals move beyond immediate needs toward independence and belonging.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Prisoner Support",
+        "text": "Welfare assistance, rehabilitation and reintegration support that helps people rebuild their lives.",
+        "action": "Support reintegration"
+      },
+      {
+        "number": "02",
+        "title": "Widow Empowerment",
+        "text": "Livelihood support and practical training that helps widows provide for their families with confidence.",
+        "action": "Support livelihoods"
+      },
+      {
+        "number": "03",
+        "title": "Orphan Care & Education",
+        "text": "Care, school support and essential resources so children can learn, grow and thrive.",
+        "action": "Support a child"
+      },
+      {
+        "number": "04",
+        "title": "Disability Inclusion",
+        "text": "Access, empowerment and equal opportunities for persons with disabilities in every community.",
+        "action": "Support inclusion"
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Our work",
+    "title": "Projects in motion.",
+    "link": "Support a project",
+    "items": [
+      {
+        "category": "Education",
+        "status": "Planning",
+        "title": "Back-to-school support",
+        "text": "Helping vulnerable children return to school with essential learning materials.",
+        "image": "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=800&q=85"
+      },
+      {
+        "category": "Livelihoods",
+        "status": "Planning",
+        "title": "Women’s skills programme",
+        "text": "Practical vocational training and small-group enterprise support for widows.",
+        "image": "https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=800&q=85"
+      },
+      {
+        "category": "Inclusion",
+        "status": "Planning",
+        "title": "Community access initiative",
+        "text": "Promoting dignity and participation for persons with disabilities.",
+        "image": "https://images.unsplash.com/photo-1494386346843-e1228450714e?auto=format&fit=crop&w=800&q=85"
+      }
+    ]
+  },
+  "impact": {
+    "eyebrow": "Our impact",
+    "title": "Proof, not promises.",
+    "intro": "We publish impact data only after it is verified, so every number represents real people and accountable work.",
+    "stats": [
+      { "value": "—", "label": "Donations verified" },
+      { "value": "—", "label": "Projects completed" },
+      { "value": "—", "label": "Communities reached" },
+      { "value": "—", "label": "Lives supported" }
+    ]
+  },
+  "donation": {
+    "eyebrow": "Donate",
+    "titleFirst": "Your kindness can",
+    "titleSecond": "change a life.",
+    "intro": "Choose a cause or give where the need is greatest. Every gift is important, and every transfer will be acknowledged after verification.",
+    "steps": [
+      { "title": "Choose an option", "text": "Select a verified Mobile Money or bank account below." },
+      { "title": "Make your gift", "text": "Confirm the account name before approving the transfer." },
+      { "title": "Notify our team", "text": "Send the optional notification form for a faster review." }
+    ],
+    "notificationEyebrow": "Optional",
+    "notificationTitle": "Let us know you gave",
+    "notificationText": "This helps us look out for your gift. It does not confirm receipt or replace official verification.",
+    "privacyTitle": "Your privacy matters.",
+    "privacyText": "We use these details only to verify and acknowledge your donation."
+  },
+  "contact": {
+    "eyebrow": "Contact us",
+    "titleFirst": "Let’s start a",
+    "titleSecond": "conversation.",
+    "intro": "For partnerships, volunteer opportunities or help with a donation, send us a message."
+  },
+  "footer": {
+    "taglineFirst": "Restoring hope.",
+    "taglineSecond": "Transforming lives.",
+    "motto": "Ghana · Humanity · Dignity"
+  }
+}
