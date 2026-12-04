@@ -1,4 +1,4 @@
-# Hope & Dignity Foundation Website
+# the OM Foundation Website
 
 A responsive website with a password-protected editor for its text, images, contact information and donation details. The server stores content in SQLite and uploaded images on disk.
 

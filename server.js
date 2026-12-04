@@ -48,6 +48,22 @@ database.prepare(`
   VALUES (1, ?, ?)
 `).run(JSON.stringify(defaults), new Date().toISOString());
 
+const savedRow = database.prepare("SELECT content FROM site_content WHERE id = 1").get();
+if (!savedRow) throw new Error("Site content is missing from the database.");
+const savedContent = JSON.parse(savedRow.content);
+const previousNames = new Set([
+  "Hope & Dignity",
+  "Hope & Dignity Foundation",
+  "OM",
+  "The OM Foundation",
+  "THE OM Foundation"
+]);
+if (previousNames.has(savedContent.foundation.name)) {
+  savedContent.foundation.name = defaults.foundation.name;
+  database.prepare("UPDATE site_content SET content = ?, updated_at = ? WHERE id = 1")
+    .run(JSON.stringify(savedContent), new Date().toISOString());
+}
+
 const app = express();
 const port = Number(process.env.PORT || 3000);
 const secureCookie = process.env.NODE_ENV === "production";
@@ -297,6 +313,6 @@ app.use((error, _req, res, _next) => {
 });
 
 app.listen(port, () => {
-  console.log(`Hope & Dignity website is running at http://localhost:${port}`);
+  console.log(`the OM Foundation website is running at http://localhost:${port}`);
   console.log(`Content editor: http://localhost:${port}/admin`);
 });

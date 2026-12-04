@@ -146,7 +146,7 @@ function renderContent(content) {
     contactMarkup += `<article class="contact-card"><span>Phone</span><a href="tel:${escapeHtml(foundation.phone.replace(/\s/g, ""))}">${escapeHtml(foundation.phone)}</a></article>`;
   }
   if (hasWhatsApp) {
-    contactMarkup += `<article class="contact-card"><span>WhatsApp</span><a href="https://wa.me/${encodeURIComponent(foundation.whatsapp)}?text=${encodeURIComponent("Hello Hope & Dignity Foundation, I would like to support your work.")}" target="_blank" rel="noopener">Start a conversation</a></article>`;
+    contactMarkup += `<article class="contact-card"><span>WhatsApp</span><a href="https://wa.me/${encodeURIComponent(foundation.whatsapp)}?text=${encodeURIComponent(`Hello ${foundation.name}, I would like to support your work.`)}" target="_blank" rel="noopener">Start a conversation</a></article>`;
   }
   if (hasText(foundation.email)) {
     contactMarkup += `<article class="contact-card"><span>Email</span><a href="mailto:${escapeHtml(foundation.email)}">${escapeHtml(foundation.email)}</a></article>`;

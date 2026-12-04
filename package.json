@@ -2,7 +2,7 @@
   "name": "hope-and-dignity-foundation",
   "version": "1.0.0",
   "private": true,
-  "description": "Hope & Dignity Foundation website and content editor",
+  "description": "the OM Foundation website and content editor",
   "scripts": {
     "start": "node server.js"
   },
