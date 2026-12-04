@@ -33,4 +33,6 @@ The site editor supports JPG, PNG, GIF and WebP uploads up to 5 MB. Save text an
 
 Host this as a Node.js application, not as a static-only website. Use a host that provides persistent disk storage, set `ADMIN_PASSWORD`, `SESSION_SECRET`, and `NODE_ENV=production` as server environment variables, and enable HTTPS. The SQLite database is in `data/content.sqlite`; uploaded images are in `uploads/`. Back up both directories together. They are intentionally excluded from Git.
 
+On Render, the server automatically trusts Render's single proxy so HTTPS admin sign-in works correctly.
+
 On its first start, the server creates the SQLite database from `content-defaults.json`. Later edits are stored in the database; changing the defaults file does not overwrite saved content.

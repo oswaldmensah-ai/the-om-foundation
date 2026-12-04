@@ -57,7 +57,9 @@ const loginAttempts = new Map();
 
 app.disable("x-powered-by");
 app.use(express.json({ limit: "1mb" }));
-if (process.env.TRUST_PROXY === "1") app.set("trust proxy", 1);
+if (process.env.RENDER === "true" || process.env.TRUST_PROXY === "1") {
+  app.set("trust proxy", 1);
+}
 
 function signExpiry(expiry) {
   return crypto.createHmac("sha256", sessionSecret).update(expiry).digest("hex");
